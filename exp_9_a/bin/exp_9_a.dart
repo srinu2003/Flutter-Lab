@@ -1,3 +1,6 @@
+// Copyright (c) 2024-2026 Srinivas Rao Tammireddy (@srinu2003)
+// Source: https://github.com/srinu2003/Flutter-Lab
+// License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
 // Utilizing GitHub API service from exp_9_a
 import 'package:exp_9_a/git_hub_api.dart' as git_hub_api;
 import 'dart:io';

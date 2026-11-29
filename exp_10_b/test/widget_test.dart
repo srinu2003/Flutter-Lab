@@ -1,3 +1,6 @@
+// Copyright (c) 2024-2026 Srinivas Rao Tammireddy (@srinu2003)
+// Source: https://github.com/srinu2003/Flutter-Lab
+// License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
 // This is a basic Flutter widget test.
 //
 // To perform an interaction with a widget in your test, use the WidgetTester

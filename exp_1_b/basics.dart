@@ -1,3 +1,6 @@
+// Copyright (c) 2024-2026 Srinivas Rao Tammireddy (@srinu2003)
+// Source: https://github.com/srinu2003/Flutter-Lab
+// License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
 void main() {
   // Variables
   var name = 'Srinivas';
@@ -29,7 +32,7 @@ void main() {
   }
 
   // Friends array
-  List<String> friends = ['Bhanu', 'Amar', 'Amulya', 'Kiran', 'Sandeep'];
+  List<String> friends = ['Person 1', 'Person 2', 'Person 3', 'Person 4', 'Person 5'];
 
   // Looping through the friends array
   for (String friend in friends) {

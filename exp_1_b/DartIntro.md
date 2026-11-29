@@ -1,3 +1,8 @@
+<!--
+  Copyright (c) 2024-2026 Srinivas Rao Tammireddy (@srinu2003)
+  Source: https://github.com/srinu2003/Flutter-Lab
+  License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+-->
 # Dart Basics
 
 Here is a basic dart program that covers some basic concepts like variables, functions, conditionals, loops, and classes:
@@ -34,7 +39,7 @@ void main() {
   }
 
   // Friends array
-  List<String> friends = ['Bhanu', 'Amar', 'Amulya', 'Kiran', 'Sandeep'];
+  List<String> friends = ['Person 1', 'Person 2', 'Person 3', 'Person 4', 'Person 5'];
 
   // Looping through the friends array
   for (String friend in friends) {
@@ -109,7 +114,7 @@ class Person {
    - `if (i == 3) break;`: Breaks the loop if `i` equals 3.
 
 7. **Friends Array**:
-   - `List<String> friends = ['Bhanu', 'Amar', 'Amulya', 'Kiran', 'Sandeep'];`: List of friends' names.
+   - `List<String> friends = ['Person 1', 'Person 2', 'Person 3', 'Person 4', 'Person 5'];`: List of friends' names.
 
 8. **Looping Through the Friends Array**:
    - `for (String friend in friends)`: Iterates over each friend in the array.
@@ -144,11 +149,11 @@ Welcome to SDC, Srinivas!
 Loop iteration 1
 Loop iteration 2
 Loop iteration 3
-Hello, Bhanu!
-Hello, Amar!
-Hello, Amulya!
-Hello, Kiran!
-Hello, Sandeep!
+Hello, Person 1!
+Hello, Person 2!
+Hello, Person 3!
+Hello, Person 4!
+Hello, Person 5!
 My name is Srinivas, I am 20 years old and my height is 5.9 feet.
 An error occurred: Unsupported operation: Infinity
 ```

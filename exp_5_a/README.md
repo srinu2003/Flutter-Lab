@@ -1,3 +1,8 @@
+<!--
+  Copyright (c) 2024-2026 Srinivas Rao Tammireddy (@srinu2003)
+  Source: https://github.com/srinu2003/Flutter-Lab
+  License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+-->
 # STATEFUL and STATELESS widgets in Flutter
 
 ## Stateless Widgets
@@ -153,10 +158,7 @@ class _MyStatefulWidgetState extends State<MyStatefulWidget> {
 - Stateless Widgets: Use these for UI elements that do not change, such as static text, icons, and layout containers.
 - Stateful Widgets: Use these for UI elements that need to change dynamically based on user input or other factors, such as forms, sliders, and interactive elements.
 
-For more detailed information, you can refer to the 
-"Beginning Flutter A Hands-on Guide to App Development" by Marco L Napoli
-, which provides in-depth examples and explanations.
-<!-- ["Beginning Flutter A Hands-on Guide to App Development" by Marco L Napoli](https://digilib.stekom.ac.id/assets/dokumen/ebook/feb_3872ce7467cbdc7beedfcdc12b2b607b0ba36429_1649057575.pdf#page=36) -->
+For more detailed information, you can refer to *"Beginning Flutter: A Hands-on Guide to App Development"* by Marco L. Napoli, which provides in-depth examples and explanations.
 
 ## Further Reading:
 - [Flutter Stateful Widgets](https://developers.google.com/learn/pathways/intro-to-flutter)

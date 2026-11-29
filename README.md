@@ -1,3 +1,9 @@
+<!--
+  Copyright (c) 2024-2026 Srinivas Rao Tammireddy (@srinu2003)
+  Source: https://github.com/srinu2003/Flutter-Lab
+  License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+-->
+
 ![Flutter](https://img.shields.io/badge/Flutter-3.0-blue)
 ![Dart](https://img.shields.io/badge/Dart-3.5-blue)
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
@@ -54,8 +60,7 @@ The Student will be able to:
 > Do not take the below Text Book as a mandatory requirement. You can always refer to the official [Flutter](https://docs.flutter.dev/get-started/learn-more) and [Dart](https://dart.dev/) documentation for learning.
 
 **TEXT BOOK:**
-<!-- 1. **Beginning Flutter: A Hands-On Guide to App Development** by Marco L. Napoli -->
-1. Marco L. Napoli. [Beginning Flutter: A Hands-on Guide to App Development.](https://digilib.stekom.ac.id/assets/dokumen/ebook/feb_3872ce7467cbdc7beedfcdc12b2b607b0ba36429_1649057575.pdf)
+1. Marco L. Napoli. **Beginning Flutter: A Hands-On Guide to App Development.**
 
 > [!TIP]
 > You can refer to the following resources for additional learning:
