@@ -71,6 +71,17 @@ The Student will be able to:
 > - [Material3 Design](https://material.io/design)
 > - [Material3 and Flutter](https://m3.material.io/develop/flutter)
 
+## Printable Lab Manual (For Faculty & Institutions)
+
+A cleanly formatted, print-ready Word template covering all 10 experiments (20 parts) is available directly in this repository:
+- **[UI_Design_Flutter_Lab_Manual_CC-BY-NC-SA.docx](./UI_Design_Flutter_Lab_Manual_CC-BY-NC-SA.docx)** — formatted in **Times New Roman** for documentation and **Consolas** monospace for code, with editable institution/department cover fields and built-in **CC BY-NC-SA 4.0** attribution.
+
+Institutions and subject faculty are welcome to customize the cover page for classroom instruction without prior permission, provided original attribution and the **CC BY-NC-SA 4.0** license terms are retained.
+
+## Gratitude & Acknowledgements
+
+I express my sincere gratitude to the academic institutions, boards of studies, and respected subject faculty who thoughtfully adopt and utilize this work—with proper attribution—to guide and empower thousands of students in learning Flutter. Your support in keeping quality learning materials accessible and properly credited is deeply appreciated.
+
 ## License
 
 This work is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License][cc-by-nc-sa]. For more details, see the [LICENSE](./LICENSE) file.
