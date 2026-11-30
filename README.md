@@ -15,6 +15,13 @@ B.Tech. III Year I Sem.
 |---|---|---|---|
 | 0 | 0 | 2 | 1 |
 
+## Gratitude & Acknowledgements
+
+I express my sincere gratitude to the academic institutions, boards of studies, and respected subject faculty who thoughtfully adopt and utilize this work—with proper attribution—to guide and empower thousands of students in learning Flutter. Your support in keeping quality learning materials accessible and properly credited is deeply appreciated.
+
+### Institutions Referencing This Repository
+- **Sreyas Institute of Engineering and Technology, Hyderabad** — Referenced in the [R25 B.Tech CSE Syllabus (A2524: UI DESIGN- FLUTTER, Page 102)](https://sreyas.ac.in/assets/files/regulations/R25/R25%20B.Tech%20CSE%20-%20Syllabus%20Upto%20II-II.pdf).
+
 List of Experiments:
 
 1.  1. [`Lab`](exp_1_a/README.md) - Install Flutter and Dart SDK.
@@ -77,10 +84,6 @@ A cleanly formatted, print-ready Word template covering all 10 experiments (20 p
 - **[UI_Design_Flutter_Lab_Manual_CC-BY-NC-SA.docx](./UI_Design_Flutter_Lab_Manual_CC-BY-NC-SA.docx)** — formatted in **Times New Roman** for documentation and **Consolas** monospace for code, with editable institution/department cover fields and built-in **CC BY-NC-SA 4.0** attribution.
 
 Institutions and subject faculty are welcome to customize the cover page for classroom instruction without prior permission, provided original attribution and the **CC BY-NC-SA 4.0** license terms are retained.
-
-## Gratitude & Acknowledgements
-
-I express my sincere gratitude to the academic institutions, boards of studies, and respected subject faculty who thoughtfully adopt and utilize this work—with proper attribution—to guide and empower thousands of students in learning Flutter. Your support in keeping quality learning materials accessible and properly credited is deeply appreciated.
 
 ## License
 
